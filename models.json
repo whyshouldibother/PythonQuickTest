@@ -1,0 +1,23 @@
+[
+    {"family": "Alibaba", "models":[
+        {
+            "model":"qwen/qwen3-32b",
+            "temperature":0.6,
+            "max_completion_tokens":4096,
+            "top_p":0.95,
+            "reasoning_effort":"default",
+            "stream":false,
+            "stop":null
+        }
+    ]},
+    {"family": "DeepSeek/Meta", "models":[
+        {
+            "model":"deepseek-r1-distill-llama-70b",
+            "temperature":0.6,
+            "max_completion_tokens":4096,
+            "top_p":0.95,
+            "stream":false,
+            "stop":null
+        }
+    ]}
+]
